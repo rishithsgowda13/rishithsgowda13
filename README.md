@@ -89,6 +89,38 @@
   </tr>
 </table>
 
+### 🔗 Achievements
+
+<table>
+  <tr>
+    <td><b>🏆 Rankathon</b></td>
+    <td>Winner — CIT, Mandya</td>
+  </tr>
+  <tr>
+    <td><b>🥈 Parivarthan</b></td>
+    <td>1st Runner-Up — VVCE, Mysore</td>
+  </tr>
+  <tr>
+    <td><b>🥈 FusionX</b></td>
+    <td>1st Runner-Up — VVCE, Mysore</td>
+  </tr>
+  <tr>
+    <td><b>🥉 CelestAI</b></td>
+    <td>2nd Runner-Up — DSU, Bangalore</td>
+  </tr>
+  <tr>
+    <td><b>🥉 Hackwarts</b></td>
+    <td>2nd Runner-Up — SSSE, Tumkur</td>
+  </tr>
+</table>
+
+### 🔗 GitHub Stats
+
+<div align="center">
+  <img src="https://github-stats-extended.vercel.app/api?username=rishithsgowda13&show_icons=true&bg_color=0d1117&title_color=ffffff&icon_color=ffffff&text_color=c9d1d9&border_color=30363d" alt="Rishith's GitHub Stats" height="175" />
+  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=rishithsgowda13&layout=compact&langs_count=8&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9&border_color=30363d" alt="Top Languages" height="175" />
+</div>
+
 ### 🔗 Connect
 
 <div align="center">
