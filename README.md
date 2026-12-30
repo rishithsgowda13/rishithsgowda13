@@ -90,11 +90,11 @@ I'm a Computer Science student from **Mysuru, India**, focused on building pract
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏛️ Mysuru Sampada</h3>
-      <p><b>Preserving Mysuru's heritage in an interactive digital guide.</b></p>
-      <p>A multi-language tourism web application showcasing Mysuru's cultural heritage, hidden gems, and travel experiences with English, Hindi, and Kannada support.</p>
-      <p><sub><b>Stack:</b> React, Vite, JavaScript, Tailwind CSS, i18n, Vercel</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/MysuruSampada"><b>View Repository →</b></a></p>
+      <h3>🏛️ Mysuru Marga</h3>
+      <p><b>Interactive heritage explorer and smart navigation for Mysuru.</b></p>
+      <p>A full-stack heritage and travel platform featuring an interactive Leaflet map with routing, 7-language i18n support, and a Gemini AI-powered cultural assistant.</p>
+      <p><sub><b>Stack:</b> React, Vite, Tailwind CSS, Leaflet, Supabase, Gemini AI, i18n</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/MYSURU-MARGA"><b>View Repository →</b></a></p>
     </td>
     <td width="50%" valign="top">
       <h3>🍲 Ahara Setu</h3>
