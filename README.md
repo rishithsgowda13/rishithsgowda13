@@ -109,22 +109,6 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p><a href="https://github.com/rishithsgowda13/Aahara-Setu"><b>View Repository →</b></a></p>
     </td>
   </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Jan Health</h3>
-      <p><b>Structured health records from medical reports.</b></p>
-      <p>A healthcare web app that extracts data from medical reports, flags critical values, tracks health trends, and generates short summaries for doctor visits.</p>
-      <p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Python, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Jan_Health"><b>View Repository →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Voxible AI</h3>
-      <p><b>Adaptive communication tool for speech and hearing accessibility.</b></p>
-      <p>A two-way communication workspace for Deaf, Hard of Hearing, and non-speaking users with live speech transcription, ASL gloss cues, text-to-speech, and a multilingual AAC phrase engine.</p>
-      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Web Speech API, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Voxible-AI"><b>View Repository →</b></a></p>
-    </td>
-  </tr>
 </table>
 
 ## Achievements
