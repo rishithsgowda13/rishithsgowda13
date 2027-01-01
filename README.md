@@ -72,7 +72,6 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
     </td>
     <td width="50%" valign="top">
       <h3>Nexus Twin</h3>
-      <p><b>Asset monitoring with connected digital twins.</b></p>
       <p>A digital twin app for tracking physical assets, viewing operational metrics, and monitoring performance in one place.</p>
       <p><sub>Private repository</sub></p>
     </td>
