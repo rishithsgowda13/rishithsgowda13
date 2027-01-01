@@ -79,37 +79,12 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Jan Health</h3>
-      <p><b>Structured health records from medical reports.</b></p>
-      <p>A healthcare web app that extracts data from medical reports, flags critical values, tracks health trends, and generates short summaries for doctor visits.</p>
-      <p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Python, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Jan_Health"><b>View Repository →</b></a></p>
+      <h3>EventGrid</h3>
+      <p><b>Full-stack event and hackathon operations platform.</b></p>
+      <p>Multi-portal system for team registration, judge allocation, live evaluation, QR check-in, and ops workflows built with Supabase and atomic RPCs.</p>
+      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Supabase</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/Event-Grid"><b>View Repository →</b></a></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>Mysuru Marga</h3>
-      <p><b>Interactive heritage map and trip planner for Mysuru.</b></p>
-      <p>A heritage and travel web app with an interactive Leaflet map, route planning, 7-language support, and a Gemini AI assistant.</p>
-      <p><sub><b>Stack:</b> React, Vite, Tailwind CSS, Leaflet, Supabase, Gemini AI, i18n</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/MYSURU-MARGA"><b>View Repository →</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Ahara Setu</h3>
-      <p><b>Connecting surplus food from donors to local NGOs.</b></p>
-      <p>A food redistribution app that matches hotels, restaurants, and donors with nearby NGOs based on urgency to cut down food waste.</p>
-      <p><sub><b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, Supabase, Vercel</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Aahara-Setu"><b>View Repository →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>Voxible AI</h3>
-      <p><b>Adaptive communication tool for speech and hearing accessibility.</b></p>
-      <p>A two-way communication workspace for Deaf, Hard of Hearing, and non-speaking users with live speech transcription, ASL gloss cues, text-to-speech, and a multilingual AAC phrase engine.</p>
-      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Web Speech API, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Voxible-AI"><b>View Repository →</b></a></p>
-    </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>6DOF-Robotic-Arm</h3>
       <p><b>Browser-controlled 6-DOF robotic arm over Web Serial.</b></p>
@@ -117,12 +92,37 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p><sub><b>Stack:</b> HTML, JavaScript, Web Serial API, C++ (Arduino)</sub></p>
       <p><a href="https://github.com/rishithsgowda13/6DOF-Robotic-Arm"><b>View Repository →</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
-      <h3>EventGrid</h3>
-      <p><b>Full-stack event and hackathon operations platform.</b></p>
-      <p>Multi-portal system for team registration, judge allocation, live evaluation, QR check-in, and ops workflows built with Supabase and atomic RPCs.</p>
-      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Event-Grid"><b>View Repository →</b></a></p>
+      <h3>Mysuru Marga</h3>
+      <p><b>Interactive heritage map and trip planner for Mysuru.</b></p>
+      <p>A heritage and travel web app with an interactive Leaflet map, route planning, 7-language support, and a Gemini AI assistant.</p>
+      <p><sub><b>Stack:</b> React, Vite, Tailwind CSS, Leaflet, Supabase, Gemini AI, i18n</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/MYSURU-MARGA"><b>View Repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Ahara Setu</h3>
+      <p><b>Connecting surplus food from donors to local NGOs.</b></p>
+      <p>A food redistribution app that matches hotels, restaurants, and donors with nearby NGOs based on urgency to cut down food waste.</p>
+      <p><sub><b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, Supabase, Vercel</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/Aahara-Setu"><b>View Repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Jan Health</h3>
+      <p><b>Structured health records from medical reports.</b></p>
+      <p>A healthcare web app that extracts data from medical reports, flags critical values, tracks health trends, and generates short summaries for doctor visits.</p>
+      <p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Python, Supabase</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/Jan_Health"><b>View Repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Voxible AI</h3>
+      <p><b>Adaptive communication tool for speech and hearing accessibility.</b></p>
+      <p>A two-way communication workspace for Deaf, Hard of Hearing, and non-speaking users with live speech transcription, ASL gloss cues, text-to-speech, and a multilingual AAC phrase engine.</p>
+      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Web Speech API, Supabase</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/Voxible-AI"><b>View Repository →</b></a></p>
     </td>
   </tr>
 </table>
