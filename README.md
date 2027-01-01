@@ -79,22 +79,6 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>EventGrid</h3>
-      <p><b>Full-stack event and hackathon operations platform.</b></p>
-      <p>Multi-portal system for team registration, judge allocation, live evaluation, QR check-in, and ops workflows built with Supabase and atomic RPCs.</p>
-      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Supabase</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/Event-Grid"><b>View Repository →</b></a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>6DOF-Robotic-Arm</h3>
-      <p><b>Browser-controlled 6-DOF robotic arm over Web Serial.</b></p>
-      <p>Hold-to-move 6-axis robotic arm controlled from a browser dashboard over USB Serial (Web Serial API) with Arduino servo firmware.</p>
-      <p><sub><b>Stack:</b> HTML, JavaScript, Web Serial API, C++ (Arduino)</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/6DOF-Robotic-Arm"><b>View Repository →</b></a></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
       <h3>Mysuru Marga</h3>
       <p><b>Interactive heritage map and trip planner for Mysuru.</b></p>
       <p>A heritage and travel web app with an interactive Leaflet map, route planning, 7-language support, and a Gemini AI assistant.</p>
@@ -107,6 +91,22 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p>A food redistribution app that matches hotels, restaurants, and donors with nearby NGOs based on urgency to cut down food waste.</p>
       <p><sub><b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, Supabase, Vercel</sub></p>
       <p><a href="https://github.com/rishithsgowda13/Aahara-Setu"><b>View Repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>EventGrid</h3>
+      <p><b>Full-stack event and hackathon operations platform.</b></p>
+      <p>Multi-portal system for team registration, judge allocation, live evaluation, QR check-in, and ops workflows built with Supabase and atomic RPCs.</p>
+      <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Supabase</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/Event-Grid"><b>View Repository →</b></a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>6DOF-Robotic-Arm</h3>
+      <p><b>Browser-controlled 6-DOF robotic arm over Web Serial.</b></p>
+      <p>Hold-to-move 6-axis robotic arm controlled from a browser dashboard over USB Serial (Web Serial API) with Arduino servo firmware.</p>
+      <p><sub><b>Stack:</b> HTML, JavaScript, Web Serial API, C++ (Arduino)</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/6DOF-Robotic-Arm"><b>View Repository →</b></a></p>
     </td>
   </tr>
 </table>
