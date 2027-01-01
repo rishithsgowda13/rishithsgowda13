@@ -66,12 +66,18 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>SafeX</h3>
-      <p><b>Quick scam detection for links, calls, and UPI IDs.</b></p>
-      <p>A client-side security web app that checks phishing links, suspicious phone patterns, scam messages, and lookalike UPI IDs in real time without sending user data to external servers.</p>
-      <p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Shadcn/UI, Framer Motion</sub></p>
-      <p><a href="https://github.com/rishithsgowda13/SafeX"><b>View Repository →</b></a></p>
+      <h3>ResQLink</h3>
+      <p><b>Disaster management platform with IoT alerts, an offline BLE mesh, and a web rescue dashboard.</b></p>
+      <p><sub>Private repository</sub></p>
     </td>
+    <td width="50%" valign="top">
+      <h3>Nexus Twin</h3>
+      <p><b>Asset monitoring with connected digital twins.</b></p>
+      <p>A digital twin app for tracking physical assets, viewing operational metrics, and monitoring performance in one place.</p>
+      <p><sub>Private repository</sub></p>
+    </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Jan Health</h3>
       <p><b>Structured health records from medical reports.</b></p>
@@ -79,8 +85,6 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p><sub><b>Stack:</b> Next.js, TypeScript, Tailwind CSS, Python, Supabase</sub></p>
       <p><a href="https://github.com/rishithsgowda13/Jan_Health"><b>View Repository →</b></a></p>
     </td>
-  </tr>
-  <tr>
     <td width="50%" valign="top">
       <h3>Mysuru Marga</h3>
       <p><b>Interactive heritage map and trip planner for Mysuru.</b></p>
@@ -88,6 +92,8 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p><sub><b>Stack:</b> React, Vite, Tailwind CSS, Leaflet, Supabase, Gemini AI, i18n</sub></p>
       <p><a href="https://github.com/rishithsgowda13/MYSURU-MARGA"><b>View Repository →</b></a></p>
     </td>
+  </tr>
+  <tr>
     <td width="50%" valign="top">
       <h3>Ahara Setu</h3>
       <p><b>Connecting surplus food from donors to local NGOs.</b></p>
@@ -95,20 +101,21 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
       <p><sub><b>Stack:</b> React, TypeScript, Vite, Tailwind CSS, Supabase, Vercel</sub></p>
       <p><a href="https://github.com/rishithsgowda13/Aahara-Setu"><b>View Repository →</b></a></p>
     </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>Nexus Twin</h3>
-      <p><b>Asset monitoring with connected digital twins.</b></p>
-      <p>A digital twin app for tracking physical assets, viewing operational metrics, and monitoring performance in one place.</p>
-      <p><sub>Private repository</sub></p>
-    </td>
     <td width="50%" valign="top">
       <h3>Voxible AI</h3>
       <p><b>Adaptive communication tool for speech and hearing accessibility.</b></p>
       <p>A two-way communication workspace for Deaf, Hard of Hearing, and non-speaking users with live speech transcription, ASL gloss cues, text-to-speech, and a multilingual AAC phrase engine.</p>
       <p><sub><b>Stack:</b> Next.js, React, TypeScript, Tailwind CSS, Web Speech API, Supabase</sub></p>
       <p><a href="https://github.com/rishithsgowda13/Voxible-AI"><b>View Repository →</b></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>6DOF-Robotic-Arm</h3>
+      <p><b>Browser-controlled 6-DOF robotic arm over Web Serial.</b></p>
+      <p>Hold-to-move 6-axis robotic arm controlled from a browser dashboard over USB Serial (Web Serial API) with Arduino servo firmware.</p>
+      <p><sub><b>Stack:</b> HTML, JavaScript, Web Serial API, C++ (Arduino)</sub></p>
+      <p><a href="https://github.com/rishithsgowda13/6DOF-Robotic-Arm"><b>View Repository →</b></a></p>
     </td>
   </tr>
 </table>
