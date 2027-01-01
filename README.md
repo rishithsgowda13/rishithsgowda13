@@ -139,7 +139,7 @@ I am a Computer Science student based in **Mysuru, India**, focused on building 
 
 <div align="center">
 
-Open to internships, hackathon teams, and backend or full-stack projects.
+Open to internships, open-source contributions, and backend or full-stack projects.
 
 <p align="center">
   <a href="https://rishithsgowda.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>&nbsp;
